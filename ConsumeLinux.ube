@@ -1,0 +1,5 @@
+Type=Exe
+Console=Yes
+Name="Consume"
+Module=modConsume; src\modConsume.bas
+Module=modSystem; src\modSystemLinux.bas
