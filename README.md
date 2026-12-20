@@ -4,7 +4,7 @@ Consume is a small console program that eats memory and holds it until you end i
 When you close its window, press Ctrl+C or kill it, the system frees everything at once.
   
 It runs on Windows and Linux (64-bit).  
-It is written in the language of Visual Basic 6 and compiled to native code with [UBE](https://github.com/Ubehage/UBE-Basic).
+It is written in Visual Basic 6 and compiled to native code with [UBE](https://github.com/Ubehage/UBE-Basic).
   
 > **Warning:** without an amount specified, Consume takes every bit of memory there is.  
 > The computer may become very slow or stop responding, and other programs may fail for lack of memory, until Consume ends.  
